@@ -1,0 +1,64 @@
+﻿<Window x:Class="AppWpfLogin2P2C.WinBegin"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:AppWpfLogin2P2C"
+        mc:Ignorable="d"
+        Title="WinBegin" Height="550" Width="400">
+    <Grid Margin="10">
+        <Grid.Background>
+            <ImageBrush ImageSource="images\fondo.jpg"/>
+        </Grid.Background>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="50"/>
+            <RowDefinition Height="2*"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="50"/>
+        </Grid.RowDefinitions>
+        <Label x:Name="lblTitulo"
+               Content="Ejemplo de DataBinding"
+               Grid.ColumnSpan="2"
+               FontSize="30"
+               FontWeight="Bold"
+               HorizontalAlignment="Center"/>
+        <StackPanel Grid.Row="2">
+            <Label x:Name="lblNomProd"
+                   Content="Producto: "
+                   FontSize="20"
+                   FontWeight="Bold"/>
+            <TextBox x:Name="txtNomProd"
+                     
+                     Height="40"
+                     Margin="5"
+                     FontSize="20"
+                     FontWeight="Bold"/>
+        </StackPanel>
+        <StackPanel Grid.Row="2"
+                    Grid.Column="2">
+            <Label x:Name="lblNomPrecio"
+                   Content="Precio: "
+                   FontSize="20"
+                   FontWeight="Bold"/>
+            <TextBox x:Name="txtNomPrecio"
+                     Height="40"
+                     Margin="5"
+                     FontSize="20"
+                     FontWeight="Bold"/>
+        </StackPanel>
+        <Button x:Name="btnAgregar"
+                Grid.Row="3"
+                Grid.Column="1"
+                Margin="10,0"
+                FontSize="20"
+                FontWeight="Bold"
+                Content="Agregar Producto"/>
+        <Button x:Name="btnRegresar"
+                Grid.Row="3"
+                Content="Regrasar" Click="btnRegresar_Click"/>
+    </Grid>
+</Window>
